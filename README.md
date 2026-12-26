@@ -159,3 +159,7 @@ python3 -m unittest discover tests
 ```
 
 This is an independent project. It isn't made or endorsed by Apple, Anthropic or Home Assistant.
+
+## Licence
+
+[MIT](LICENSE)
