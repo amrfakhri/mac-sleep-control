@@ -1,0 +1,62 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Add a Mac",
+        "description": "The address must be one the Mac can open. Use your outside address (https) if the Mac also leaves home.",
+        "data": {"name": "Name of the Mac", "url": "Home Assistant address"}
+      },
+      "pair": {
+        "title": "Pair the Mac",
+        "description": "Run the installer on the Mac and paste this code when it asks. Treat it like a password.\n\n```\n{code}\n```\n\nYou can see it again later under Configure."
+      }
+    },
+    "error": {"invalid_url": "Enter a full address that starts with http:// or https://"}
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Pairing code",
+        "description": "Paste this code in the installer on the Mac. Treat it like a password.\n\n```\n{code}\n```"
+      }
+    }
+  },
+  "services": {
+    "sleep_in": {
+      "name": "Sleep timer",
+      "description": "Puts the Mac to sleep after a number of minutes. Replaces a running timer.",
+      "fields": {
+        "device_id": {"name": "Mac", "description": "The Mac to put to sleep."},
+        "minutes": {"name": "Minutes", "description": "How long to wait, from 1 minute to 24 hours."}
+      }
+    }
+  },
+  "entity": {
+    "binary_sensor": {"online": {"name": "Online"}},
+    "sensor": {
+      "status": {
+        "name": "Sleep status",
+        "state": {"normal": "Sleeps normally", "always": "Always awake", "claude": "Awake for Claude", "screen": "Screen stays on", "low_battery": "Battery low, sleep allowed"}
+      },
+      "battery_level": {"name": "Battery"},
+      "battery_state": {"name": "Charging", "state": {"charging": "Charging", "on_battery": "On battery", "full": "Full", "not_charging": "Not charging"}},
+      "battery_health": {"name": "Battery health"},
+      "power_draw": {"name": "Power draw"},
+      "cpu_usage": {"name": "CPU"},
+      "memory_used": {"name": "Memory used"},
+      "storage_free": {"name": "Storage free"},
+      "started": {"name": "Started"}
+    },
+    "select": {"mode": {"name": "Sleep mode", "state": {"normal": "Normal", "claude": "Awake while Claude works", "always": "Always awake"}}},
+    "switch": {"screen_on": {"name": "Keep screen on"}, "sleep_after_claude": {"name": "Sleep when Claude finishes"}},
+    "number": {"awake_limit": {"name": "Always awake limit"}, "screen_limit": {"name": "Keep screen on limit"}, "brightness": {"name": "Screen brightness"}},
+    "button": {
+      "lock": {"name": "Lock"},
+      "sound": {"name": "Play sound"},
+      "sleep": {"name": "Sleep now"},
+      "cancel_sleep": {"name": "Cancel sleep timer"},
+      "restart": {"name": "Restart"},
+      "shutdown": {"name": "Shut down"}
+    }
+  }
+}

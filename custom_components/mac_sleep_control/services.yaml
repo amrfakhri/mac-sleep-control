@@ -1,0 +1,15 @@
+sleep_in:
+  fields:
+    device_id:
+      required: true
+      selector:
+        device:
+          integration: mac_sleep_control
+    minutes:
+      required: true
+      default: 30
+      selector:
+        number:
+          min: 1
+          max: 1440
+          unit_of_measurement: min

@@ -1,0 +1,23 @@
+{
+  "entity": {
+    "sensor": {
+      "status": {"default": "mdi:sleep"},
+      "battery_health": {"default": "mdi:battery-heart-variant"},
+      "battery_state": {"default": "mdi:power-plug"},
+      "cpu_usage": {"default": "mdi:speedometer"},
+      "memory_used": {"default": "mdi:memory"}
+    },
+    "select": {"mode": {"default": "mdi:sleep-off"}},
+    "switch": {"screen_on": {"default": "mdi:monitor-shimmer"}, "sleep_after_claude": {"default": "mdi:power-sleep"}},
+    "number": {"awake_limit": {"default": "mdi:timer-sand"}, "screen_limit": {"default": "mdi:timer-sand"}, "brightness": {"default": "mdi:brightness-6"}},
+    "button": {
+      "lock": {"default": "mdi:lock"},
+      "sound": {"default": "mdi:volume-high"},
+      "sleep": {"default": "mdi:power-sleep"},
+      "cancel_sleep": {"default": "mdi:timer-off-outline"},
+      "restart": {"default": "mdi:restart"},
+      "shutdown": {"default": "mdi:power"}
+    }
+  },
+  "services": {"sleep_in": {"service": "mdi:timer-outline"}}
+}

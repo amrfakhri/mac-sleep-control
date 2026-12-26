@@ -1,0 +1,13 @@
+{
+  "domain": "mac_sleep_control",
+  "name": "Mac Sleep Control",
+  "codeowners": [],
+  "config_flow": true,
+  "dependencies": ["http", "webhook", "frontend"],
+  "documentation": "https://github.com/amrfakhri/mac-sleep-control",
+  "integration_type": "device",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/amrfakhri/mac-sleep-control/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}
